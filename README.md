@@ -14,18 +14,18 @@
 ### 📝2026 夏休み集中復習ログ（コピペ用：|  |  |  |  | <a href="">link</a> |<br>）
 | 日付 | 言語/分野 | テーマ | リンク |<br>
 | 7/31 | markdown | README | - | コード練習のやり方の方針確定 |<br>
-| 7/31 | Python | 01_01 | 計算の復習 | <a href="https://github.com/fine-devlog/code_practice_memo/tree/main/python-course/01_01">link<a> |<br>
-| 8/03 | Python | 01_02 | 表示の基本ルールとリストの基礎 | <a href="https://github.com/fine-devlog/code_practice_memo/tree/main/python-course/01_02">link</a> |<br>
-| 8/06 | Python | 02_01 | リストと金額計算 | <a href="https://github.com/fine-devlog/code_practice_memo/tree/main/python-course/02_01">link</a> |<br>
-| 8/07 | Python | 02_02 | if文　基礎編 | <a href="https://github.com/fine-devlog/code_practice_memo/tree/main/python-course/02_02">link</a> |<br>
-| 8/08 | Python | 03_01 | if文　応用編 | <a href="https://github.com/fine-devlog/code_practice_memo/tree/main/python-course/03_01">link</a> |<br>
-| 8/09 | Python | 03_02 | for文の利用 | <a href="https://github.com/fine-devlog/code_practice_memo/tree/main/python-course/03_02">link</a> |<br>
-| 8/10 | Python | 04_01 | 関数定義その１ | <a href="https://github.com/fine-devlog/code_practice_memo/tree/main/python-course/04_01">link</a> |<br>
-| 8/13 | Python | 04_02 | 関数定義その２ | <a href="https://github.com/fine-devlog/code_practice_memo/tree/main/python-course/04_02">link</a> |<br>
-| 8/14 | Python | 05_01 | 関数定義その３ | <a href="https://github.com/fine-devlog/code_practice_memo/tree/main/python-course/05_01">link</a> |<br>
-| 8/15 | Python | 05_02 | 関数定義その４ | <a href="https://github.com/fine-devlog/code_practice_memo/tree/main/python-course/05_02">link</a> |<br>
-| 8/17 | Python | 06_01 | 関数定義その５ | <a href="https://github.com/fine-devlog/code_practice_memo/tree/main/python-course/06_01">link</a> |<br>
-| 8/22 | Python | 06-02 | mathモジュール | <a href="https://github.com/fine-devlog/code_practice_memo/tree/main/python-course/06-02">link</a> |<br>
+| 7/31 | Python | 01_calc-review | 計算の復習 | <a href="https://github.com/fine-devlog/code_practice_memo/tree/main/python-course/01_calc-review">link<a> |<br>
+| 8/03 | Python | 02_print-and-list | 表示の基本ルールとリストの基礎 | <a href="https://github.com/fine-devlog/code_practice_memo/tree/main/python-course/02_print-and-list">link</a> |<br>
+| 8/06 | Python | 03_dict-price | リストと金額計算 | <a href="https://github.com/fine-devlog/code_practice_memo/tree/main/python-course/03_dict-price">link</a> |<br>
+| 8/07 | Python | 04_if-basic | if文　基礎編 | <a href="https://github.com/fine-devlog/code_practice_memo/tree/main/python-course/04_if-basic">link</a> |<br>
+| 8/08 | Python | 05_if-leap-year | if文　応用編 | <a href="https://github.com/fine-devlog/code_practice_memo/tree/main/python-course/05_if-leap-year">link</a> |<br>
+| 8/09 | Python | 06_for-sum-average | for文の利用 | <a href="https://github.com/fine-devlog/code_practice_memo/tree/main/python-course/06_for-sum-average">link</a> |<br>
+| 8/10 | Python | 07_def-arithmetic | 関数定義その１ | <a href="https://github.com/fine-devlog/code_practice_memo/tree/main/python-course/07_def-arithmetic">link</a> |<br>
+| 8/13 | Python | 08_def-unit-conversion | 関数定義その２ | <a href="https://github.com/fine-devlog/code_practice_memo/tree/main/python-course/08_def-unit-conversion">link</a> |<br>
+| 8/14 | Python | 09_def-average-variance | 関数定義その３ | <a href="https://github.com/fine-devlog/code_practice_memo/tree/main/python-course/09_def-average-variance">link</a> |<br>
+| 8/15 | Python | 10_global-scope | 関数定義その４ | <a href="https://github.com/fine-devlog/code_practice_memo/tree/main/python-course/10_global-scope">link</a> |<br>
+| 8/17 | Python | 11_grade-count | 関数定義その５ | <a href="https://github.com/fine-devlog/code_practice_memo/tree/main/python-course/11_grade-count">link</a> |<br>
+| 8/22 | Python | 12_math-module | mathモジュール | <a href="https://github.com/fine-devlog/code_practice_memo/tree/main/python-course/12_math-module">link</a> |<br>
 | 2026/12/03 | Python | 00-1_hello-python | リポジトリ整理のため移行（2026/4/22作成、旧リポジトリ「hello-python」：名前を入力すると挨拶を返すプログラム） | <a href="https://github.com/fine-devlog/code_practice_memo/tree/main/python-course/00-1_hello-python">link</a> |<br>
 | 2026/12/03 | Python | 00-2_simple-calculator | リポジトリ整理のため移行（2026/4/28作成、旧リポジトリ「simple-calculator」：四則演算プログラム） | <a href="https://github.com/fine-devlog/code_practice_memo/tree/main/python-course/00-2_simple-calculator">link</a> |<br>
 | 2026/12/03 | Python | 00-3_calculator_2 | リポジトリ整理のため移行（2026/5/10作成、旧リポジトリ「calculator_2」：累積代入・大小比較プログラム） | <a href="https://github.com/fine-devlog/code_practice_memo/tree/main/python-course/00-3_calculator_2">link</a> |<br>
