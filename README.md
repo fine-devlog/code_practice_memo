@@ -25,7 +25,7 @@
 | 8/14 | Python | 05_01 | 関数定義その３ | <a href="https://github.com/fine-devlog/code_practice_memo/tree/main/python-course/05_01">link</a> |<br>
 | 8/15 | Python | 05_02 | 関数定義その４ | <a href="https://github.com/fine-devlog/code_practice_memo/tree/main/python-course/05_02">link</a> |<br>
 | 8/17 | Python | 06_01 | 関数定義その５ | <a href="https://github.com/fine-devlog/code_practice_memo/tree/main/python-course/06_01">link</a> |<br>
-| 8/22 | Python | 06-02 | mathモジュール | <a href="https://github.com/fine-devlog/code_practice_memo/tree/main/python-course/06_02">link</a> |<br>
+| 8/22 | Python | 06-02 | mathモジュール | <a href="https://github.com/fine-devlog/code_practice_memo/tree/main/python-course/06-02">link</a> |<br>
 | 2026/12/03 | Python | 00-1_hello-python | リポジトリ整理のため移行（2026/4/22作成、旧リポジトリ「hello-python」：名前を入力すると挨拶を返すプログラム） | <a href="https://github.com/fine-devlog/code_practice_memo/tree/main/python-course/00-1_hello-python">link</a> |<br>
 | 2026/12/03 | Python | 00-2_simple-calculator | リポジトリ整理のため移行（2026/4/28作成、旧リポジトリ「simple-calculator」：四則演算プログラム） | <a href="https://github.com/fine-devlog/code_practice_memo/tree/main/python-course/00-2_simple-calculator">link</a> |<br>
 | 2026/12/03 | Python | 00-3_calculator_2 | リポジトリ整理のため移行（2026/5/10作成、旧リポジトリ「calculator_2」：累積代入・大小比較プログラム） | <a href="https://github.com/fine-devlog/code_practice_memo/tree/main/python-course/00-3_calculator_2">link</a> |<br>

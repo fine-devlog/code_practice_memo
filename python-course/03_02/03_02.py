@@ -1,3 +1,7 @@
+# ===== メモ（もとは README.md に書いていた内容） =====
+# for文の利用
+# ==================================================
+
 str_list=["apple", "banana", "cherry", "peach", "grape"]
 for x in str_list:
     print(x)

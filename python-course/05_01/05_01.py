@@ -1,3 +1,7 @@
+# ===== メモ（もとは README.md に書いていた内容） =====
+# 関数定義その３
+# ==================================================
+
 def average(num_list):
     return(sum(num_list)/len(num_list))
 
