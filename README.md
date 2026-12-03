@@ -16,7 +16,7 @@
 | 7/31 | markdown | README | - | コード練習のやり方の方針確定 |<br>
 | 7/31 | Python | 01_calc-review | 計算の復習 | <a href="https://github.com/fine-devlog/code_practice_memo/tree/main/python-course/01_calc-review">link<a> |<br>
 | 8/03 | Python | 02_print-and-list | 表示の基本ルールとリストの基礎 | <a href="https://github.com/fine-devlog/code_practice_memo/tree/main/python-course/02_print-and-list">link</a> |<br>
-| 8/06 | Python | 03_dict-price | リストと金額計算 | <a href="https://github.com/fine-devlog/code_practice_memo/tree/main/python-course/03_dict-price">link</a> |<br>
+| 8/06 | Python | 03_dict-price | 辞書と金額計算 | <a href="https://github.com/fine-devlog/code_practice_memo/tree/main/python-course/03_dict-price">link</a> |<br>
 | 8/07 | Python | 04_if-basic | if文　基礎編 | <a href="https://github.com/fine-devlog/code_practice_memo/tree/main/python-course/04_if-basic">link</a> |<br>
 | 8/08 | Python | 05_if-leap-year | if文　応用編 | <a href="https://github.com/fine-devlog/code_practice_memo/tree/main/python-course/05_if-leap-year">link</a> |<br>
 | 8/09 | Python | 06_for-sum-average | for文の利用 | <a href="https://github.com/fine-devlog/code_practice_memo/tree/main/python-course/06_for-sum-average">link</a> |<br>
